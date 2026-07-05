@@ -1,4 +1,4 @@
-replicaCount: 3
+replicaCount: 5
 image:
   repository: ghcr.io/stefanprodan/podinfo
   tag: 6.14.0
@@ -7,13 +7,13 @@ image:
 
 probes:
   readiness:
-    initialDelaySeconds: 15
+    initialDelaySeconds: 10
     timeoutSeconds: 5
     failureThreshold: 3
     successThreshold: 1
     periodSeconds: 10
   liveness:
-    initialDelaySeconds: 15
+    initialDelaySeconds: 10
     timeoutSeconds: 5
     failureThreshold: 3
     successThreshold: 1
